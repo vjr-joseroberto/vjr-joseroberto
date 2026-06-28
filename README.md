@@ -6,7 +6,7 @@ Blockchain Researcher | MSc Candidate
 
 * 🎓 MSc Candidate in Computer Science
 * ⚡ Researching Blockchain Applications
-* 🔐 Working with Hyperledger Fabric and Cryptographic Hash Functions
+* 🔐 Working with Cryptographic Hash Functions
 * 🌎 Interested in Tokenization, RWA and Web3
 
 ## Current Research
